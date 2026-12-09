@@ -6,6 +6,9 @@ Deterministic, stdlib only, no network, no environment variables.
 
 import os
 
+# The joke, in one line: the setup buys a robot to avoid cleaning, the
+# payoff spends a whole weekend of work so the robot can avoid one step.
+# Laziness outsourced to a machine, then re-insourced on the machine's behalf.
 LINE = (
     "I bought a robot vacuum so I'd never have to clean, "
     "then spent a whole weekend building it a ramp "
